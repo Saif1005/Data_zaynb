@@ -1,0 +1,4626 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Ontology [
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY xml "http://www.w3.org/XML/1998/namespace" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/user/ontologies/2025/8/untitled-ontology-22"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     ontologyIRI="http://www.semanticweb.org/user/ontologies/2025/8/untitled-ontology-22">
+    <Prefix name="" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Import>http://edamontology.org</Import>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal datatypeIRI="&rdfs;Literal">Ontology for the coordination of cognitive and tool-based multi-agent systems in a cancer genomics analysis pipeline</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal datatypeIRI="&rdfs;Literal">OncoMAAS Ontology</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <Literal datatypeIRI="&xsd;anyURI">https://gatk.broadinstitute.org</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="owl:versionInfo"/>
+        <Literal datatypeIRI="&rdfs;Literal">v0.3.0 (2025-10-21)</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#16SrRNAMicromeSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AIExplainability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ATACSseq"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AccessControl"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ActionabilityAssessment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AdapterTrimming"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Agent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AgentFacet"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AgentRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AgentType"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Alignment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AlignmentRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AmpliconSquencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnalyticCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnalyticKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnalyticMultiOmics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AnnotationRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Architecture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AuditLogging"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Automated"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutomationLevel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BAM"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BED"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BiomedicalDataBase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BisulfateSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CRAM"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CentralizedArchitecture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChIPSeq"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalDataRegulation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalInterpretation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalInterpretationRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ClinicalReasoningSupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CohortComparison"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommunicationProtocol"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoordinatorAgent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DataEncryption"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DataPrivacy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DataSharingPolicy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DistributedArchitecture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExecutionMode"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExecutorAgent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExplainerAgent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FASTA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FASTQ"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FileFormat"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FunctionalAnnotation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FusionGeneSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GTF"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GuidelineComplianceCheck"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HIPAACompliance"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HybridArchitecture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HybridExecution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InformedConsent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InteroperabilityStandard"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeAnalytics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LLM-AssistedReasoning"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LLMReasoning"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MetaGenomicSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MetaPairSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Metric"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MonitorAgent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MonoAgentArchitecture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MultiOmicIntegration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ParallelExecution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PathogenicityClassification"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PipelineStep"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PopulationFrequencyLookup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PostAlignment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PostAlignmentProcessing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PostAlignmentRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ProvenanceRecord"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ProvenanceTracking"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityAssessment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityControl"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityControleRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNASeq"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReadAlignment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReasoningCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReducedRepresentationBisulfiteSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReferenceGenome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Report"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReportGeneration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ReturnOfResultPolicy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RoleBasedReasoning"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SAF"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SAM"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SecurityAndEthics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SemiAutomated"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SequencingType"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SequentialExecution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SigleCellRNAseq"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SingleCellSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SoftwareTool"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SpatialTranscriptomics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StorageLocation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TargetedPanelSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TertiaryAnalysis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TertiaryAnalysisRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TherapeuticRecommendation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TherapeuticRecommendationRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Trimming"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TrimmingRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VCF"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Variant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Variant-Filtering"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VariantAnnotation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VariantCalling"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VariantCallingRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VariantDetection"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VariantFiltering"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VariantFilteringRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Visualisation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VisualisationCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VisualisationRole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WholeExomeSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WholeGenomeSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#WholeGenomeShortReadSequencing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#biasAndFairness"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#SupportsRole"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#annotatedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#annotatesWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#consumes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#derivedFrom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#detectsVariant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ensuresComplianceWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#followsStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#governedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAgent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasCapability"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasComponent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDatabase"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasEthicsModule"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasInput"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMetric"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasOutput"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPipelineStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasProtocol"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasProvenance"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasQualityReport"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasReferenceGenome"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasTool"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasrole"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#immediatelyPrecedesStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#interprets"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isComponentOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#performedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#performsStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#precedesStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#produces"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requiresCapability"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#storedAt"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#storesFile"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#usedInStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#usesTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#HasPrivacyLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Lengthmin"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#VersionCaller"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#accessMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#adapter-Sequence"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#adapterSequence"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#afThreshold"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#agentCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#agentId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#agentName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#agentStatus"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#agentType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#agentVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#alertLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#algorithmName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#algorithmVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#alignerName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#alignerVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#alignmentTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#alleleDepth"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#alleleFrequency"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#altAllele"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#analysisAlgorithm"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#analysisType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#annotation-Tool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#annotationDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#annotationTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#apiEndPoint"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#approvalRole"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#archDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#archName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#assemblyName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#assemblyVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#auditabilityScore"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#authenticationMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#authorizationModel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#backetName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#battleneckRisk"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#callerName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#callerVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#capabilityDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#capabilityName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#centralNodeRole"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#centralServices"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#chromosome"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#citation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#classification"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#clinSig"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#cohortSize"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#commandLine"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#communicationBus"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#complexityLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#complianceStatus"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#consensusProtocol"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#consequence"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#coordinationPattern"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#coordinationStrategy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#createdAt"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#createdBy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#criteriaUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#databasesUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#datasetCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#datasetscount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#datatype"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dbAcronym"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dbName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dbVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#decesionAutonomy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#deploymentEnvironment"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#depth"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#depthMin"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#diseaseCoverage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#distributedServices"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#drugName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#duplicateRate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#duplicationRate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#endTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#environmentHash"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#evidence-Level"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#evidenceLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#evidenceModel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#executionCommand"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#executionLog"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#explainabilityLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#explanationConfidence"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#explanationText"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#faultToleranceLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#filter-Criteria"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#filterCriteria"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#gcContent"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#geneCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#geneSymbol"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#genomeAssembly"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#graphType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#guidanceProvided"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#guidelineName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#guidelineUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasAccessLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasAnonymizationTechnique"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasApprovalRequired"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasAuditFrequency"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasComplianceStatus"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasConsentDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasConsentType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasEffectiveDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasEncryptionAlgorithm"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasExpirationDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasExplanationMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasGoverningBody"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasHIPAASafeguardChecklistId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasJurisdiction"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasKeyLength"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasKeyRotationPeriod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasLastHIPAAAuditDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasLastReviewDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasLogRetentionPeriod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasLogStorageLocation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasModeVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasNotificationMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasOwner"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasPolicyName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasRecipientType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasReferenceURL"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasRegulationCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasRegulationVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasReturnPolicyType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasRiskLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSharedState"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasSharingScope"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasToolName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasToolVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTransparenceScore"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTurnaroundTimeDays"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hgvs-c"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hgvs-p"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#humanApprovalRequired"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#humanInLoopPercent"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hybridRational"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#impact"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#inputModalities"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#integratedMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#integrationMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#interpretationLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#interventionRequired"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isAsynchronous"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isEncryptedAtRest"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isEncryptedInTransit"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isRevocationAllowed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#knowledgeBasedUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#last-Update"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lastRun"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lastUpdate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#latencyMs"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#levelDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#levelName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#licence"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#manualStepCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#mappingRate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#masterCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#maxWaitTimeSeconds"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#meanCoverage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#messageProtocol"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#metricName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#metricNotes"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#metricUnit"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#metricValue"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#minDepth"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#minLength"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#minQuality"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#minVAF"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#min_Quality"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#modelName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#modelVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#monitoredMetric"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#monitoringEnabled"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nameCaller"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nameOfModel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nodeCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#normalizationTechnique"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#notes"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#omicsType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#omicsTypes"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ontologyLinked"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#orchestrationTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#organismScope"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#osiLayer"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#outputType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#pValue"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#parametersJson"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#partitionStrategy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#passFail"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#path"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#pathogenicityScore"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#pipelineVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ploidyModel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#populationDB"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#position"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#processingStep"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#processingStepName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#processingTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#promptTemplate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#protocolAcronym"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#protocolName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#pubmedID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#q30"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#qcStatus"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#qcThreshold"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#qcTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#qualityCutoff"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reasoningMethod"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#refAllele"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#referenceGenomeUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#region"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#releaseDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#replicationFactor"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reportCreatedAt"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reportGenerated"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reportGenerator"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reportName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reportType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#requiresSubscription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#retryPolicy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roleDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roleName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#rollbackEnabled"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#rsID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#runTimeSeconds"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#scalabilityLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#score"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#scoringSchema"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#slaSeconds"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#softwareUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#source-URI"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#sourceURI"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#specVersion"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#specializationLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#startTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#status"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#storageURI"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#supportedModalities"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#supportsExtensibility"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#temperature"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#testUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#threshold"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#throughput"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#tool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#toolUsed"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#transport"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#trimmingTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#typeDescription"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#typeName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#usedDataBase"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#usedGuideline"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#usesPseudonymization"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#variantCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#versionOfModel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#violationsCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#visualisationTool"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#workflowID"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/format_1930"/>
+        <Class IRI="#FASTQ"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/format_2572"/>
+        <Class IRI="#BAM"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/format_3016"/>
+        <Class IRI="#VCF"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/operation_0004"/>
+        <Class IRI="#PipelineStep"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/operation_2428"/>
+        <Class IRI="#QualityControl"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/operation_2945"/>
+        <Class IRI="#TertiaryAnalysis"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://edamontology.org/operation_3695"/>
+        <Class IRI="#Variant-Filtering"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Alignment"/>
+        <ObjectIntersectionOf>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasInput"/>
+                <Class IRI="#FASTQ"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasOutput"/>
+                <Class IRI="#BAM"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#QualityControl"/>
+        <ObjectIntersectionOf>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasInput"/>
+                <Class IRI="#FASTQ"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasOutput"/>
+                <Class IRI="#Report"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#VariantAnnotation"/>
+        <ObjectIntersectionOf>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#annotatesWith"/>
+                <Class IRI="#BiomedicalDataBase"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasInput"/>
+                <Class IRI="#VCF"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#VariantCalling"/>
+        <ObjectIntersectionOf>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasInput"/>
+                <Class IRI="#BAM"/>
+            </ObjectSomeValuesFrom>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasOutput"/>
+                <Class IRI="#VCF"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#16SrRNAMicromeSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AIExplainability"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ATACSseq"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AccessControl"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ActionabilityAssessment"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AdapterTrimming"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Agent"/>
+        <Class IRI="#AgentFacet"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Agent"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasCapability"/>
+            <Class IRI="#AnalyticCapability"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Agent"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasrole"/>
+            <Class IRI="#AgentRole"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Agent"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#performsStep"/>
+            <Class IRI="#PipelineStep"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AgentFacet"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AgentRole"/>
+        <Class IRI="#AgentFacet"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AgentType"/>
+        <Class IRI="#AgentFacet"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Alignment"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Alignment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#FASTQ"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Alignment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#BAM"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Alignment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasReferenceGenome"/>
+            <Class IRI="#ReferenceGenome"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AlignmentRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AmpliconSquencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnalyticCapability"/>
+        <Class IRI="#AgentFacet"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnalyticCapability"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#SupportsRole"/>
+            <Class IRI="#AgentRole"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnalyticKnowledge"/>
+        <Class IRI="#AgentType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnalyticMultiOmics"/>
+        <Class IRI="#AgentType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AnnotationRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Architecture"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AuditLogging"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Automated"/>
+        <Class IRI="#AutomationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AutomationLevel"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BAM"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BED"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BiomedicalDataBase"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BisulfateSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CRAM"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CentralizedArchitecture"/>
+        <Class IRI="#Architecture"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChIPSeq"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalDataRegulation"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalInterpretation"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalInterpretation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalInterpretation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalInterpretation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#interprets"/>
+            <Class IRI="#Variant"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalInterpretationRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ClinicalReasoningSupport"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CohortComparison"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationProtocol"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoordinatorAgent"/>
+        <Class IRI="#Agent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DataEncryption"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DataPrivacy"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DataSharingPolicy"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DistributedArchitecture"/>
+        <Class IRI="#Architecture"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExecutionMode"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExecutorAgent"/>
+        <Class IRI="#Agent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExplainerAgent"/>
+        <Class IRI="#Agent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FASTA"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FASTQ"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FileFormat"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FunctionalAnnotation"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FusionGeneSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GTF"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GuidelineComplianceCheck"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HIPAACompliance"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HybridArchitecture"/>
+        <Class IRI="#Architecture"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HybridExecution"/>
+        <Class IRI="#ExecutionMode"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InformedConsent"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InteroperabilityStandard"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeAnalytics"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LLM-AssistedReasoning"/>
+        <Class IRI="#ReasoningCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LLMReasoning"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MetaGenomicSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MetaPairSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Metric"/>
+        <Class IRI="http://edamontology.org/data_1772"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Metric"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MonitorAgent"/>
+        <Class IRI="#Agent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MonoAgentArchitecture"/>
+        <Class IRI="#Architecture"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MultiOmicIntegration"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ParallelExecution"/>
+        <Class IRI="#ExecutionMode"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PathogenicityClassification"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PipelineStep"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PipelineStep"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#FileFormat"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PipelineStep"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#FileFormat"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PipelineStep"/>
+        <ObjectMaxCardinality cardinality="1">
+            <ObjectProperty IRI="#hasReferenceGenome"/>
+            <Class IRI="#ReferenceGenome"/>
+        </ObjectMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PopulationFrequencyLookup"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostAlignment"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostAlignment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#BAM"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostAlignment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#CRAM"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostAlignmentProcessing"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PostAlignmentRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProvenanceRecord"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProvenanceTracking"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityAssessment"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityControl"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityControl"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#FASTQ"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityControl"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityControleRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNASeq"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReadAlignment"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReasoningCapability"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReducedRepresentationBisulfiteSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReferenceGenome"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Report"/>
+        <Class IRI="http://edamontology.org/format_2330"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Report"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Report"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasMetric"/>
+            <Class IRI="#Metric"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReportGeneration"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ReturnOfResultPolicy"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RoleBasedReasoning"/>
+        <Class IRI="#ReasoningCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SAF"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SAM"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SecurityAndEthics"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SemiAutomated"/>
+        <Class IRI="#AutomationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SequencingType"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SequentialExecution"/>
+        <Class IRI="#ExecutionMode"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SigleCellRNAseq"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SingleCellSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SoftwareTool"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpatialTranscriptomics"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StorageLocation"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TargetedPanelSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TertiaryAnalysis"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TertiaryAnalysis"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#FileFormat"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TertiaryAnalysis"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TertiaryAnalysisRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TherapeuticRecommendation"/>
+        <Class IRI="http://edamontology.org/operation_2423"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TherapeuticRecommendation"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TherapeuticRecommendation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TherapeuticRecommendation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TherapeuticRecommendationRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Trimming"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Trimming"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#FASTQ"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Trimming"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#FASTQ"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TrimmingRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VCF"/>
+        <Class IRI="#FileFormat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Variant"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Variant-Filtering"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Variant-Filtering"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#VCF"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Variant-Filtering"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#VCF"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantAnnotation"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantAnnotation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#annotatesWith"/>
+            <Class IRI="#BiomedicalDataBase"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantAnnotation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#VCF"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantAnnotation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantCalling"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantCalling"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#detectsVariant"/>
+            <Class IRI="#Variant"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantCalling"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#BAM"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantCalling"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#VCF"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantCalling"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasReferenceGenome"/>
+            <Class IRI="#ReferenceGenome"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantCallingRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantDetection"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantFiltering"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VariantFilteringRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Visualisation"/>
+        <Class IRI="#PipelineStep"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Visualisation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasInput"/>
+            <Class IRI="#FileFormat"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Visualisation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasOutput"/>
+            <Class IRI="#Report"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VisualisationCapability"/>
+        <Class IRI="#AnalyticCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VisualisationRole"/>
+        <Class IRI="#AgentRole"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WholeExomeSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WholeGenomeSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WholeGenomeShortReadSequencing"/>
+        <Class IRI="#SequencingType"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#biasAndFairness"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#16SrRNAMicromeSequencing"/>
+        <Class IRI="#ATACSseq"/>
+        <Class IRI="#AmpliconSquencing"/>
+        <Class IRI="#BisulfateSequencing"/>
+        <Class IRI="#ChIPSeq"/>
+        <Class IRI="#FusionGeneSequencing"/>
+        <Class IRI="#MetaGenomicSequencing"/>
+        <Class IRI="#MetaPairSequencing"/>
+        <Class IRI="#RNASeq"/>
+        <Class IRI="#ReducedRepresentationBisulfiteSequencing"/>
+        <Class IRI="#SigleCellRNAseq"/>
+        <Class IRI="#SingleCellSequencing"/>
+        <Class IRI="#SpatialTranscriptomics"/>
+        <Class IRI="#TargetedPanelSequencing"/>
+        <Class IRI="#WholeExomeSequencing"/>
+        <Class IRI="#WholeGenomeSequencing"/>
+        <Class IRI="#WholeGenomeShortReadSequencing"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Alignment"/>
+        <Class IRI="#ClinicalInterpretation"/>
+        <Class IRI="#PostAlignment"/>
+        <Class IRI="#QualityControl"/>
+        <Class IRI="#TherapeuticRecommendation"/>
+        <Class IRI="#Trimming"/>
+        <Class IRI="#Variant-Filtering"/>
+        <Class IRI="#VariantAnnotation"/>
+        <Class IRI="#VariantCalling"/>
+        <Class IRI="#Visualisation"/>
+    </DisjointClasses>
+    <DisjointUnion>
+        <Class IRI="#SecurityAndEthics"/>
+        <Class IRI="#AIExplainability"/>
+        <Class IRI="#AccessControl"/>
+        <Class IRI="#AuditLogging"/>
+        <Class IRI="#ClinicalDataRegulation"/>
+        <Class IRI="#DataEncryption"/>
+        <Class IRI="#DataPrivacy"/>
+        <Class IRI="#DataSharingPolicy"/>
+        <Class IRI="#HIPAACompliance"/>
+        <Class IRI="#InformedConsent"/>
+        <Class IRI="#ReturnOfResultPolicy"/>
+        <Class IRI="#biasAndFairness"/>
+    </DisjointUnion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#consumes"/>
+        <ObjectProperty IRI="#hasInput"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasAgent"/>
+        <ObjectProperty IRI="#hasComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasDatabase"/>
+        <ObjectProperty IRI="#hasComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasEthicsModule"/>
+        <ObjectProperty IRI="#hasComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasPipelineStep"/>
+        <ObjectProperty IRI="#hasComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasProtocol"/>
+        <ObjectProperty IRI="#hasComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasTool"/>
+        <ObjectProperty IRI="#hasComponent"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#immediatelyPrecedesStep"/>
+        <ObjectProperty IRI="#precedesStep"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#produces"/>
+        <ObjectProperty IRI="#hasOutput"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#requiresCapability"/>
+        <ObjectProperty IRI="#SupportsRole"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#annotatedBy"/>
+        <ObjectProperty IRI="#annotatesWith"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#ensuresComplianceWith"/>
+        <ObjectProperty IRI="#governedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#precedesStep"/>
+        <ObjectProperty IRI="#followsStep"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasComponent"/>
+        <ObjectProperty IRI="#isComponentOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#performsStep"/>
+        <ObjectProperty IRI="#performedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#storedAt"/>
+        <ObjectProperty IRI="#storesFile"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#usesTool"/>
+        <ObjectProperty IRI="#usedInStep"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasReferenceGenome"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#storedAt"/>
+    </FunctionalObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#immediatelyPrecedesStep"/>
+    </AsymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#hasComponent"/>
+    </TransitiveObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#precedesStep"/>
+    </TransitiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#immediatelyPrecedesStep"/>
+    </IrreflexiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#SupportsRole"/>
+        <Class IRI="#AnalyticCapability"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#annotatedBy"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#annotatesWith"/>
+        <Class IRI="#VariantAnnotation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#consumes"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#derivedFrom"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#detectsVariant"/>
+        <Class IRI="#VariantCalling"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#ensuresComplianceWith"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#governedBy"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasAgent"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasCapability"/>
+        <Class IRI="#Agent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasComponent"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasDatabase"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasEthicsModule"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasInput"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasMetric"/>
+        <Class IRI="#Report"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasOutput"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPipelineStep"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasProtocol"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasProvenance"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasQualityReport"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasReferenceGenome"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasTool"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasrole"/>
+        <Class IRI="#Agent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#immediatelyPrecedesStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#interprets"/>
+        <Class IRI="#ClinicalInterpretation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isComponentOf"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#performedBy"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#performsStep"/>
+        <Class IRI="#Agent"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#precedesStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#produces"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requiresCapability"/>
+        <Class IRI="#AgentRole"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#storedAt"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#storesFile"/>
+        <Class IRI="#StorageLocation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#usedInStep"/>
+        <Class IRI="#SoftwareTool"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#usesTool"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#SupportsRole"/>
+        <Class IRI="#AgentRole"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#annotatedBy"/>
+        <Class IRI="#VariantAnnotation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#annotatesWith"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#consumes"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#derivedFrom"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#detectsVariant"/>
+        <Class IRI="#Variant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ensuresComplianceWith"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#governedBy"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasAgent"/>
+        <Class IRI="#Agent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasCapability"/>
+        <Class IRI="#AnalyticCapability"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasComponent"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasDatabase"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasEthicsModule"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasInput"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasMetric"/>
+        <Class IRI="#Metric"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasOutput"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPipelineStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasProtocol"/>
+        <Class IRI="#CommunicationProtocol"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasProvenance"/>
+        <Class IRI="#ProvenanceRecord"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasQualityReport"/>
+        <Class IRI="#Report"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasReferenceGenome"/>
+        <Class IRI="#ReferenceGenome"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasTool"/>
+        <Class IRI="#SoftwareTool"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasrole"/>
+        <Class IRI="#AgentRole"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#immediatelyPrecedesStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#interprets"/>
+        <Class IRI="#Variant"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isComponentOf"/>
+        <Class IRI="#MultiAgentsArchitectureForOncoGenomicAnalysis"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#performedBy"/>
+        <Class IRI="#Agent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#performsStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#precedesStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#produces"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requiresCapability"/>
+        <Class IRI="#AnalyticCapability"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#storedAt"/>
+        <Class IRI="#StorageLocation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#storesFile"/>
+        <Class IRI="#FileFormat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#usedInStep"/>
+        <Class IRI="#PipelineStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#usesTool"/>
+        <Class IRI="#SoftwareTool"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#HasPrivacyLevel"/>
+        <Class IRI="#DataPrivacy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#Lengthmin"/>
+        <Class IRI="#AdapterTrimming"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#VersionCaller"/>
+        <Class IRI="#VariantDetection"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#adapter-Sequence"/>
+        <Class IRI="#AdapterTrimming"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#adapterSequence"/>
+        <Class IRI="#TrimmingRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#afThreshold"/>
+        <Class IRI="#PopulationFrequencyLookup"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#agentCount"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#agentId"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#agentName"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#agentStatus"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#agentType"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#agentVersion"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#alertLevel"/>
+        <Class IRI="#MonitorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#algorithmName"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#algorithmVersion"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#alignerName"/>
+        <Class IRI="#ReadAlignment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#alignerVersion"/>
+        <Class IRI="#ReadAlignment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#alignmentTool"/>
+        <Class IRI="#AlignmentRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#alleleDepth"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#alleleFrequency"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#altAllele"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#analysisAlgorithm"/>
+        <Class IRI="#AnalyticMultiOmics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#analysisType"/>
+        <Class IRI="#TertiaryAnalysisRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#annotation-Tool"/>
+        <Class IRI="#FunctionalAnnotation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#annotationDate"/>
+        <Class IRI="#FunctionalAnnotation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#annotationTool"/>
+        <Class IRI="#AnnotationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#apiEndPoint"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#approvalRole"/>
+        <Class IRI="#SemiAutomated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#archDescription"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#archName"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#assemblyName"/>
+        <Class IRI="#ReferenceGenome"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#assemblyVersion"/>
+        <Class IRI="#ReferenceGenome"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#auditabilityScore"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#authenticationMethod"/>
+        <Class IRI="#AccessControl"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#authorizationModel"/>
+        <Class IRI="#AccessControl"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#backetName"/>
+        <Class IRI="#StorageLocation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#battleneckRisk"/>
+        <Class IRI="#CentralizedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#callerName"/>
+        <Class IRI="#VariantCallingRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#callerVersion"/>
+        <Class IRI="#VariantCallingRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#capabilityDescription"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#capabilityName"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#centralNodeRole"/>
+        <Class IRI="#CentralizedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#centralServices"/>
+        <Class IRI="#HybridArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#chromosome"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#citation"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#classification"/>
+        <Class IRI="#PathogenicityClassification"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#clinSig"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#cohortSize"/>
+        <Class IRI="#CohortComparison"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#commandLine"/>
+        <Class IRI="#ProvenanceRecord"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#communicationBus"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#complexityLevel"/>
+        <Class IRI="#MonoAgentArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#complianceStatus"/>
+        <Class IRI="#GuidelineComplianceCheck"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#consensusProtocol"/>
+        <Class IRI="#DistributedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#consequence"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#coordinationPattern"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#coordinationStrategy"/>
+        <Class IRI="#CoordinatorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#createdAt"/>
+        <Class IRI="#ProvenanceRecord"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#createdBy"/>
+        <Class IRI="#ProvenanceRecord"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#criteriaUsed"/>
+        <Class IRI="#PathogenicityClassification"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#databasesUsed"/>
+        <Class IRI="#AnnotationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#datasetCount"/>
+        <Class IRI="#AnalyticMultiOmics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#datasetscount"/>
+        <Class IRI="#MultiOmicIntegration"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#datatype"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dbAcronym"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dbName"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dbVersion"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#decesionAutonomy"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#deploymentEnvironment"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#depth"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#depthMin"/>
+        <Class IRI="#VariantDetection"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#description"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#diseaseCoverage"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#distributedServices"/>
+        <Class IRI="#HybridArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#drugName"/>
+        <Class IRI="#TherapeuticRecommendationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#duplicateRate"/>
+        <Class IRI="#ReadAlignment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#duplicationRate"/>
+        <Class IRI="#QualityAssessment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#endTime"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#environmentHash"/>
+        <Class IRI="#ProvenanceRecord"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#evidence-Level"/>
+        <Class IRI="#ClinicalReasoningSupport"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#evidenceLevel"/>
+        <Class IRI="#TherapeuticRecommendationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#evidenceModel"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#executionCommand"/>
+        <Class IRI="#ExecutorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#executionLog"/>
+        <Class IRI="#ExecutorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#explainabilityLevel"/>
+        <Class IRI="#AnalyticKnowledge"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#explanationConfidence"/>
+        <Class IRI="#ExplainerAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#explanationText"/>
+        <Class IRI="#ExplainerAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#faultToleranceLevel"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#filter-Criteria"/>
+        <Class IRI="#VariantFiltering"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#filterCriteria"/>
+        <Class IRI="#VariantFilteringRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#gcContent"/>
+        <Class IRI="#QualityAssessment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#geneCount"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#geneSymbol"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#genomeAssembly"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#graphType"/>
+        <Class IRI="#VisualisationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#guidanceProvided"/>
+        <Class IRI="#SemiAutomated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#guidelineName"/>
+        <Class IRI="#GuidelineComplianceCheck"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#guidelineUsed"/>
+        <Class IRI="#ClinicalInterpretationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasAccessLevel"/>
+        <Class IRI="#AccessControl"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasAnonymizationTechnique"/>
+        <Class IRI="#DataPrivacy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasApprovalRequired"/>
+        <Class IRI="#DataSharingPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasAuditFrequency"/>
+        <Class IRI="#AuditLogging"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasComplianceStatus"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasConsentDate"/>
+        <Class IRI="#InformedConsent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasConsentType"/>
+        <Class IRI="#InformedConsent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasDescription"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasEffectiveDate"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasEncryptionAlgorithm"/>
+        <Class IRI="#DataEncryption"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasExpirationDate"/>
+        <Class IRI="#DataSharingPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasExplanationMethod"/>
+        <Class IRI="#AIExplainability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasGoverningBody"/>
+        <Class IRI="#ClinicalDataRegulation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasHIPAASafeguardChecklistId"/>
+        <Class IRI="#HIPAACompliance"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasJurisdiction"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasKeyLength"/>
+        <Class IRI="#DataEncryption"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasKeyRotationPeriod"/>
+        <Class IRI="#DataEncryption"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasLastHIPAAAuditDate"/>
+        <Class IRI="#HIPAACompliance"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasLastReviewDate"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasLogRetentionPeriod"/>
+        <Class IRI="#AuditLogging"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasLogStorageLocation"/>
+        <Class IRI="#AuditLogging"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasModeVersion"/>
+        <Class IRI="#AIExplainability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasNotificationMethod"/>
+        <Class IRI="#ReturnOfResultPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasOwner"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasPolicyName"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasRecipientType"/>
+        <Class IRI="#DataSharingPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasReferenceURL"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasRegulationCode"/>
+        <Class IRI="#ClinicalDataRegulation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasRegulationVersion"/>
+        <Class IRI="#ClinicalDataRegulation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasReturnPolicyType"/>
+        <Class IRI="#ReturnOfResultPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasRiskLevel"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSharedState"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasSharingScope"/>
+        <Class IRI="#DataSharingPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasToolName"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasToolVersion"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTransparenceScore"/>
+        <Class IRI="#AIExplainability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTurnaroundTimeDays"/>
+        <Class IRI="#ReturnOfResultPolicy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasVersion"/>
+        <Class IRI="#SecurityAndEthics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hgvs-c"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hgvs-p"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#humanApprovalRequired"/>
+        <Class IRI="#SemiAutomated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#humanInLoopPercent"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hybridRational"/>
+        <Class IRI="#HybridArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#impact"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#inputModalities"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#integratedMethod"/>
+        <Class IRI="#AnalyticMultiOmics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#integrationMethod"/>
+        <Class IRI="#MultiOmicIntegration"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#interpretationLevel"/>
+        <Class IRI="#ClinicalInterpretationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#interventionRequired"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isAsynchronous"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isEncryptedAtRest"/>
+        <Class IRI="#DataEncryption"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isEncryptedInTransit"/>
+        <Class IRI="#DataEncryption"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isRevocationAllowed"/>
+        <Class IRI="#InformedConsent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#knowledgeBasedUsed"/>
+        <Class IRI="#AnalyticKnowledge"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#last-Update"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#lastRun"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#lastUpdate"/>
+        <Class IRI="#MonitorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#latencyMs"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#levelDescription"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#levelName"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#licence"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#manualStepCount"/>
+        <Class IRI="#AutomationLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#mappingRate"/>
+        <Class IRI="#ReadAlignment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#masterCount"/>
+        <Class IRI="#CentralizedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#maxWaitTimeSeconds"/>
+        <Class IRI="#SemiAutomated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#meanCoverage"/>
+        <Class IRI="#ReadAlignment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#messageProtocol"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#metricName"/>
+        <Class IRI="#Metric"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#metricNotes"/>
+        <Class IRI="#Metric"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#metricUnit"/>
+        <Class IRI="#Metric"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#metricValue"/>
+        <Class IRI="#Metric"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#minDepth"/>
+        <Class IRI="#VariantFilteringRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#minLength"/>
+        <Class IRI="#TrimmingRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#minQuality"/>
+        <Class IRI="#VariantFilteringRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#minVAF"/>
+        <Class IRI="#VariantDetection"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#min_Quality"/>
+        <Class IRI="#VariantFiltering"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#modelName"/>
+        <Class IRI="#LLMReasoning"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#modelVersion"/>
+        <Class IRI="#LLMReasoning"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#monitoredMetric"/>
+        <Class IRI="#MonitorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#monitoringEnabled"/>
+        <Class IRI="#Automated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nameCaller"/>
+        <Class IRI="#VariantDetection"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nameOfModel"/>
+        <Class IRI="#KnowledgeAnalytics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nodeCount"/>
+        <Class IRI="#DistributedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#normalizationTechnique"/>
+        <Class IRI="#AnalyticMultiOmics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#notes"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#omicsType"/>
+        <Class IRI="#AnalyticMultiOmics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#omicsTypes"/>
+        <Class IRI="#MultiOmicIntegration"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ontologyLinked"/>
+        <Class IRI="#AnalyticKnowledge"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#orchestrationTool"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#organismScope"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#osiLayer"/>
+        <Class IRI="#CommunicationProtocol"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#outputType"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#pValue"/>
+        <Class IRI="#CohortComparison"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#parametersJson"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#partitionStrategy"/>
+        <Class IRI="#DistributedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#passFail"/>
+        <Class IRI="#QualityAssessment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#path"/>
+        <Class IRI="#StorageLocation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#pathogenicityScore"/>
+        <Class IRI="#PathogenicityClassification"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#pipelineVersion"/>
+        <Class IRI="#ProvenanceRecord"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ploidyModel"/>
+        <Class IRI="#VariantDetection"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#populationDB"/>
+        <Class IRI="#PopulationFrequencyLookup"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#position"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#processingStep"/>
+        <Class IRI="#PostAlignmentRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#processingStepName"/>
+        <Class IRI="#PostAlignmentProcessing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#processingTool"/>
+        <Class IRI="#PostAlignmentProcessing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#promptTemplate"/>
+        <Class IRI="#LLMReasoning"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#protocolAcronym"/>
+        <Class IRI="#CommunicationProtocol"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#protocolName"/>
+        <Class IRI="#CommunicationProtocol"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#pubmedID"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#q30"/>
+        <Class IRI="#QualityAssessment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#qcStatus"/>
+        <Class IRI="#QualityControleRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#qcThreshold"/>
+        <Class IRI="#QualityControleRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#qcTool"/>
+        <Class IRI="#QualityControleRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#qualityCutoff"/>
+        <Class IRI="#AdapterTrimming"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reasoningMethod"/>
+        <Class IRI="#AnalyticKnowledge"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#refAllele"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#referenceGenomeUsed"/>
+        <Class IRI="#AlignmentRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#region"/>
+        <Class IRI="#StorageLocation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#releaseDate"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#replicationFactor"/>
+        <Class IRI="#DistributedArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reportCreatedAt"/>
+        <Class IRI="#Report"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reportGenerated"/>
+        <Class IRI="#VisualisationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reportGenerator"/>
+        <Class IRI="#Report"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reportName"/>
+        <Class IRI="#Report"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reportType"/>
+        <Class IRI="#Report"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#requiresSubscription"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#retryPolicy"/>
+        <Class IRI="#Automated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#roleDescription"/>
+        <Class IRI="#AgentRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#roleName"/>
+        <Class IRI="#AgentRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#rollbackEnabled"/>
+        <Class IRI="#Automated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#rsID"/>
+        <Class IRI="#Variant"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#runTimeSeconds"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#scalabilityLevel"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#score"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#scoringSchema"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#slaSeconds"/>
+        <Class IRI="#Automated"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#softwareUsed"/>
+        <Class IRI="#TertiaryAnalysisRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#source-URI"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#sourceURI"/>
+        <Class IRI="#ReferenceGenome"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#specVersion"/>
+        <Class IRI="#CommunicationProtocol"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#specializationLevel"/>
+        <Class IRI="#AgentType"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#startTime"/>
+        <Class IRI="#Agent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#status"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#storageURI"/>
+        <Class IRI="#StorageLocation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#supportedModalities"/>
+        <Class IRI="#AgentType"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#supportsExtensibility"/>
+        <Class IRI="#MonoAgentArchitecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#temperature"/>
+        <Class IRI="#LLMReasoning"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#testUsed"/>
+        <Class IRI="#CohortComparison"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#threshold"/>
+        <Class IRI="#AnalyticCapability"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#throughput"/>
+        <Class IRI="#Architecture"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#tool"/>
+        <Class IRI="#PostAlignmentRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#toolUsed"/>
+        <Class IRI="#ExecutorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#transport"/>
+        <Class IRI="#CommunicationProtocol"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#trimmingTool"/>
+        <Class IRI="#TrimmingRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#typeDescription"/>
+        <Class IRI="#AgentType"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#typeName"/>
+        <Class IRI="#AgentType"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#usedDataBase"/>
+        <Class IRI="#FunctionalAnnotation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#usedGuideline"/>
+        <Class IRI="#ClinicalReasoningSupport"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#usesPseudonymization"/>
+        <Class IRI="#DataPrivacy"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#variantCount"/>
+        <Class IRI="#BiomedicalDataBase"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#versionOfModel"/>
+        <Class IRI="#KnowledgeAnalytics"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#violationsCount"/>
+        <Class IRI="#GuidelineComplianceCheck"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#visualisationTool"/>
+        <Class IRI="#VisualisationRole"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#workflowID"/>
+        <Class IRI="#CoordinatorAgent"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#HasPrivacyLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#Lengthmin"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#VersionCaller"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#adapter-Sequence"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#adapterSequence"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#afThreshold"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#agentCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#agentId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#agentName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#agentStatus"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#agentType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#agentVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#alertLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#algorithmName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#algorithmVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#alignerName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#alignerVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#alignmentTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#alleleDepth"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#alleleFrequency"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#altAllele"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#analysisAlgorithm"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#analysisType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#annotation-Tool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#annotationDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#annotationTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#apiEndPoint"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#approvalRole"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#archDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#archName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#assemblyName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#assemblyVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#auditabilityScore"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#authenticationMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#authorizationModel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#backetName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#battleneckRisk"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#callerName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#callerVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#capabilityDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#capabilityName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#centralServices"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#chromosome"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#citation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#classification"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#clinSig"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#cohortSize"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#commandLine"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#communicationBus"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#complexityLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#complianceStatus"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#consensusProtocol"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#consequence"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#coordinationPattern"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#coordinationStrategy"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#createdAt"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#createdBy"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#criteriaUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#databasesUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#datasetCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#datasetscount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#datatype"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dbAcronym"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dbName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dbVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#decesionAutonomy"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#deploymentEnvironment"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#depth"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#depthMin"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#description"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#diseaseCoverage"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#distributedServices"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#drugName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#duplicateRate"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#duplicationRate"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#endTime"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#environmentHash"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#evidence-Level"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#evidenceLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#evidenceModel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#executionCommand"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#executionLog"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#explainabilityLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#explanationConfidence"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#explanationText"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#faultToleranceLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#filter-Criteria"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#filterCriteria"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#gcContent"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#geneCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#geneSymbol"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#genomeAssembly"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#graphType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#guidanceProvided"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#guidelineName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#guidelineUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasAccessLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasAnonymizationTechnique"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasApprovalRequired"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasAuditFrequency"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasComplianceStatus"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasConsentDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasConsentType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasEffectiveDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasEncryptionAlgorithm"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasExpirationDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasExplanationMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasGoverningBody"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasHIPAASafeguardChecklistId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasJurisdiction"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasKeyLength"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasKeyRotationPeriod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasLastHIPAAAuditDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasLastReviewDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasLogRetentionPeriod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasLogStorageLocation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasModeVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasNotificationMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasOwner"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasPolicyName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasRecipientType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasReferenceURL"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasRegulationCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasRegulationVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasReturnPolicyType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasRiskLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSharedState"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasSharingScope"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasToolName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasToolVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTransparenceScore"/>
+        <Datatype abbreviatedIRI="xsd:float"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTurnaroundTimeDays"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hgvs-c"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hgvs-p"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#humanApprovalRequired"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#humanInLoopPercent"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hybridRational"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#impact"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#inputModalities"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#integratedMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#integrationMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#interpretationLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#interventionRequired"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isAsynchronous"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isEncryptedAtRest"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isEncryptedInTransit"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isRevocationAllowed"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#knowledgeBasedUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#last-Update"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#lastRun"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#lastUpdate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#latencyMs"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#levelDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#levelName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#licence"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#manualStepCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#mappingRate"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#masterCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#maxWaitTimeSeconds"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#meanCoverage"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#messageProtocol"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#metricName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#metricNotes"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#metricUnit"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#metricValue"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#minDepth"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#minLength"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#minQuality"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#minVAF"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#min_Quality"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#modelName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#modelVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#monitoredMetric"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#monitoringEnabled"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nameCaller"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nameOfModel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nodeCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#normalizationTechnique"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#notes"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#omicsType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#omicsTypes"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ontologyLinked"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#orchestrationTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#organismScope"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#osiLayer"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#outputType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#pValue"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#parametersJson"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#partitionStrategy"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#passFail"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#path"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#pathogenicityScore"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#pipelineVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ploidyModel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#populationDB"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#position"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#processingStep"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#processingStepName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#processingTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#promptTemplate"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#protocolAcronym"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#protocolName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#pubmedID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#q30"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#qcStatus"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#qcThreshold"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#qcTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#qualityCutoff"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reasoningMethod"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#refAllele"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#referenceGenomeUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#region"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#releaseDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#replicationFactor"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reportCreatedAt"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reportGenerated"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reportGenerator"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reportName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reportType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#requiresSubscription"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#retryPolicy"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#roleDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#roleName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#rollbackEnabled"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#rsID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#runTimeSeconds"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#scalabilityLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#score"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#scoringSchema"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#slaSeconds"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#softwareUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#source-URI"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#sourceURI"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#specVersion"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#specializationLevel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#startTime"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#status"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#storageURI"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#supportedModalities"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#supportsExtensibility"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#temperature"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#testUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#threshold"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#throughput"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#tool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#toolUsed"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#transport"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#trimmingTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#typeDescription"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#typeName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#usedDataBase"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#usedGuideline"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#usesPseudonymization"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#variantCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#versionOfModel"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#violationsCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#visualisationTool"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#workflowID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#ClinicalInterpretation</IRI>
+        <IRI>http://edamontology.org/operation_2945</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PostAlignment</IRI>
+        <IRI>http://edamontology.org/operation_0258</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#VariantAnnotation</IRI>
+        <IRI>http://edamontology.org/operation_0361</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#VariantCalling</IRI>
+        <IRI>#VariantCalling</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#Visualisation</IRI>
+        <IRI>http://edamontology.org/topic_0092</IRI>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
